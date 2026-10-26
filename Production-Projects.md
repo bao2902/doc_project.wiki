@@ -36,6 +36,16 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/2840bd8f-5623-4ea0-82ff-f45b69f0ae8f" />
 
+# Experience with Cosatech
+
+## 1. Project: Cloud Migration Engineering
+
+<img alt="image" src="https://github.com/user-attachments/assets/b2ad3207-e209-41df-9a35-91a131d73023" />
+
+## 2. Project: Batch Application Development & Support
+
+<img alt="image" src="https://github.com/user-attachments/assets/69f3ec38-0da8-4825-91a7-7fa63e912887" />
+
 
 
 
