@@ -14,3 +14,27 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/8671486b-2361-4a80-8e3a-126ab7be1820" />
 
+## Project: Healthcare Workforce Data Warehouse Modernization
+
+<img alt="image" src="https://github.com/user-attachments/assets/1571654b-1d9b-4c8e-8079-3ba25b678d17" />
+
+## Project: Environmental Data Platform Engineering
+
+<img alt="image" src="https://github.com/user-attachments/assets/ce19e47d-7dea-4b7d-a7e7-8af7f0eafb1d" />
+
+## Project: Media Advertising Database Optimization
+
+<img alt="image" src="https://github.com/user-attachments/assets/65d7f73b-8725-40c5-abb5-77c743c3fe6e" />
+
+
+
+
+
+
+
+
+
+
+
+
+
