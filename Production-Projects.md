@@ -46,8 +46,23 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/69f3ec38-0da8-4825-91a7-7fa63e912887" />
 
+# Experience with CSC (DXC)
 
+## 1. Project: Healthcare-Operative Data Framework & Web Applications Maintenance, Support, & Enhancement
 
+<img alt="image" src="https://github.com/user-attachments/assets/e2e80a90-6a17-4d0e-96d5-ae048122564a" />
+
+# Experience with Global Vision
+
+## 1. Project: Point Of Sales (POS) Applications Maintenance, Support, & Development
+
+<img alt="image" src="https://github.com/user-attachments/assets/8b8f5d08-56f9-4ed7-908b-b473b1ae5b73" />
+
+# Experience with Viet Knowledge
+
+## 1. Project: Accounting & Human Resource Applications Maintenance, Support, & Development
+
+<img alt="image" src="https://github.com/user-attachments/assets/6c51f718-07de-49b6-8c7d-514ceb2b48b7" />
 
 
 
